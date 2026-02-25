@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A’malie Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <!-- HEADER / NAV -->
+    <header class="header">
+      <div class="nav">
+        <nav class="nav-left">
+          <a href="#" class="nav-link">ACCESSORIES</a>
+          <a href="#" class="nav-link">APPAREL</a>
+          <a href="#" class="nav-link">FOOTWEAR</a>
+          <a href="#" class="nav-link">FREE ITEMS</a>
+          <a href="#" class="nav-link">PERSONAL CARE</a>
+        </nav>
+
+        <a class="brand" href="#">
+          <span class="brand-name">A’malie</span>
+          <span class="brand-sub">STUDIO</span>
+        </a>
+
+        <nav class="nav-right">
+          <a href="#" class="nav-link">SEARCH</a>
+          <a href="#" class="nav-link">ACCOUNT</a>
+          <a href="#" class="nav-link">DKK | EUR</a>
+          <a href="#" class="nav-link">WISHLIST</a>
+          <a href="#" class="nav-link">CART</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <img
+          class="hero-bg"
+          src="img/heroudentekst.png"
+          alt="scandinavisk pige"
+        />
+
+        <div class="hero-content">
+          <h1 class="hero-title">LAST CHANCE</h1>
+
+          <div class="hero-subrow">
+            <span class="hero-sub">FINAL CALL</span>
+            <span class="hero-sub">EXTRA 15% OFF</span>
+          </div>
+
+          <a class="discover discover-light hero-discover" href="#">DISCOVER</a>
+        </div>
+      </section>
+
+      <!-- SHOP BY CATEGORY -->
+      <section class="section section-cream">
+        <div class="section-head">
+          <h2 class="section-title">SHOP BY CATEGORY</h2>
+        </div>
+
+        <div class="category-grid">
+          <a class="tile tile-ready" href="#">
+            <img src="img/readyyy.png" alt="Ready-to-wear" />
+            <span class="tile-label tile-label-left">APPAREL</span>
+          </a>
+
+          <a class="tile tile-bags" href="#">
+            <img src="img/zebrabag.jpg" alt="Bags" />
+            <span class="tile-label">FREE ITEMS</span>
+          </a>
+
+          <a class="tile tile-beauty" href="#">
+            <img src="img/beautyyyyy.png" alt="Beauty" />
+            <span class="tile-label">PERSONAL CARE</span>
+          </a>
+
+          <a class="tile tile-footwear" href="#">
+            <img src="img/foot.jpg" alt="Footwear" />
+            <span class="tile-label tile-label-left">FOOTWEAR</span>
+          </a>
+
+          <a class="tile tile-accessories" href="#">
+            <img src="img/accesories.jpg" alt="Accessories" />
+            <span class="tile-label">ACCESSORIES</span>
+          </a>
+
+          <a class="tile tile-active" href="#">
+            <img src="img/activeeeg.png" alt="Active" />
+            <span class="tile-label tile-label-left">SPORTING GOODS</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- MOST WANTED -->
+      <section class="section section-cream">
+        <div class="section-head">
+          <h2 class="section-title">MOST WANTED</h2>
+          <a class="discover" href="#">DISCOVER</a>
+        </div>
+
+        <div class="carousel">
+          <button class="car-btn" aria-label="Previous">‹</button>
+
+          <div class="products-row">
+            <article class="product">
+              <div class="product-img">
+                <img src="img/BOOTS PROD.webp" alt="Boots" />
+              </div>
+              <div class="product-meta">
+                <div class="product-name">A’HELENA BOOTS</div>
+                <div class="product-price">1699 DKK</div>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-img">
+                <img src="img/BAG.jpg" alt="Bag" />
+              </div>
+              <div class="product-meta">
+                <div class="product-name">A’BOU BAG</div>
+                <div class="product-price">2599 DKK</div>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-img">
+                <img src="img/hvidbluse.png" alt="Knitted blouse" />
+                <span class="badge">-30%</span>
+              </div>
+              <div class="product-meta">
+                <div class="product-name">A’MELINA KNITTED BLOUSE</div>
+                <div class="product-price">
+                  <span class="strike">1099 DKK</span> 769,30 DKK
+                </div>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-img">
+                <img src="img/LIPSN CHEEK.png" alt="Lips & cheeks kit" />
+              </div>
+              <div class="product-meta">
+                <div class="product-name">A’LIPS & CHEEKS KIT</div>
+                <div class="product-price">599 DKK</div>
+              </div>
+            </article>
+          </div>
+
+          <button class="car-btn" aria-label="Next">›</button>
+        </div>
+
+        <div class="carousel-dots">
+          <span class="dot"></span>
+          <span class="dot dot-active"></span>
+          <span class="dot"></span>
+        </div>
+      </section>
+
+      <!-- EDITORIAL (A’ Table...) + SS26 overlay -->
+      <section class="section section-cream section-tight-top">
+        <div class="editorial-card">
+          <img
+            class="editorial-bg"
+            src="img/balletsfrontfoto.png"
+            alt="A’ Table, Mesdames"
+          />
+
+          <div class="editorial-title">A’ Table, Mesdames</div>
+
+          <div class="editorial-ss26">
+            <div class="ss26-label">SS26</div>
+            <a class="discover discover-light" href="#">DISCOVER</a>
+          </div>
+        </div>
+
+        <!-- NEW COLLECTION -->
+        <div class="section-head section-head-tight">
+          <h2 class="section-title">NEW COLLECTION</h2>
+          <a class="discover" href="#">DISCOVER</a>
+        </div>
+
+        <div class="carousel">
+          <button class="car-btn" aria-label="Previous">‹</button>
+
+          <div class="products-row">
+            <article class="product">
+              <div class="product-img">
+                <img src="img/greenstiletto.png" alt="A’Muse Wedge" />
+              </div>
+              <div class="product-meta">
+                <div class="product-name">A’MUSE WEDGE</div>
+                <div class="product-price">599 DKK</div>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-img">
+                <img src="img/gz jakke.webp" alt="A’Sigga Trench" />
+              </div>
+              <div class="product-meta">
+                <div class="product-name">A’SIGGA TRENCH</div>
+                <div class="product-price">2100 DKK</div>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-img">
+                <img src="img/gestuz.avif" alt="A’Marly Roz Blazer" />
+              </div>
+              <div class="product-meta">
+                <div class="product-name">A’MARLY ROZ BLAZER</div>
+                <div class="product-price">1800 DKK</div>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-img">
+                <img src="img/alabo.png" alt="A’malie S 22 fragrance" />
+              </div>
+              <div class="product-meta">
+                <div class="product-name">A’MALIE S 22 FRAGRANCE</div>
+                <div class="product-price">1300 DKK</div>
+              </div>
+            </article>
+          </div>
+
+          <button class="car-btn" aria-label="Next">›</button>
+        </div>
+
+        <div class="carousel-dots">
+          <span class="dot"></span>
+          <span class="dot dot-active"></span>
+          <span class="dot"></span>
+        </div>
+
+        <!-- STORIES -->
+        <div class="stories">
+          <a class="story" href="#">
+            <img src="img/basic.jpg" alt="Perfect Basics" />
+            <span class="story-label">Perfect Bacis</span>
+          </a>
+          <a class="story" href="#">
+            <img src="img/stilte.jpg" alt="A’Season In Heels" />
+            <span class="story-label">A’Season In Heels</span>
+          </a>
+          <a class="story" href="#">
+            <img src="img/dot.jpg" alt="Power Of Dot" />
+            <span class="story-label">Power Of Dot</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- TRUST BAR -->
+      <section class="trust">
+        <div class="trust-item">
+          <div class="trust-title">FREE<br />DELIVERY</div>
+          <div class="trust-sub">FROM 1000 DKK</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-title">SECURE<br />PAYMENTS</div>
+          <div class="trust-sub">AND PAYMENTS IN 3X OR 4X AVAILABLE</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-title">EASY<br />RETURNS</div>
+          <div class="trust-sub">RETURNS AND EXCHANGES WITHIN 15 DAYS</div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="footer-inner">
+          <div class="footer-news">
+            <div class="footer-title">MORE A’MALIE THIS WAY</div>
+            <div class="footer-muted">JOIN #HOUSEOFAMALIESTUDIO</div>
+            <div class="footer-muted">GET 10% OFF YOUR FIRST ORDER!</div>
+
+            <div class="footer-checks">
+              <label class="check">
+                <input type="checkbox" checked />
+                <span>FASHION</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" checked />
+                <span>BEAUTY</span>
+              </label>
+            </div>
+
+            <form class="footer-form">
+              <input type="email" placeholder="Email Address" />
+              <button type="submit" aria-label="Submit">→</button>
+            </form>
+          </div>
+
+          <div class="footer-cols">
+            <div class="col">
+              <div class="col-title">ORDER</div>
+              <a href="#">FOLLOW MY ORDER</a>
+              <a href="#">MANAGE MY RETURN</a>
+              <a href="#">MY ACCOUNT</a>
+            </div>
+
+            <div class="col">
+              <div class="col-title">HELP</div>
+              <a href="#">CONTACT</a>
+              <a href="#">RETURNS</a>
+              <a href="#">FAQ</a>
+              <a href="#">SIZE GUIDE</a>
+              <a href="#">CARE GUIDE</a>
+            </div>
+
+            <div class="col">
+              <div class="col-title">ABOUT</div>
+              <a href="#">A’MALIE STUDIO</a>
+              <a href="#">HOUSE OF A’MALIE</a>
+              <a href="#">OUR ADDRESSES</a>
+              <a href="#">JOIN US</a>
+              <a href="#">OUR PACKAGING</a>
+            </div>
+
+            <div class="col">
+              <div class="col-title">LEGAL</div>
+              <a href="#">GTS</a>
+              <a href="#">PRIVACY POLICY</a>
+              <a href="#">LEGAL INFORMATION</a>
+              <a href="#">ACCESSIBILITY</a>
+              <a href="#">COOKIES</a>
+            </div>
+          </div>
+
+          <div class="footer-rating">
+            <div class="col-title">EVALUATION AMALIE STUDIO</div>
+            <div class="rating-line">
+              <span class="stars">★★★★★</span>
+              <span class="rating-num">4.9</span>
+            </div>
+            <a class="rating-link" href="#"
+              >CUSTOMERS RATE US 4.9/5 BASED ON 523 REVIEWS.</a
+            >
+
+            <div class="pay-title">SECURE ONLINE PAYMENT</div>
+            <div class="pay-icons">
+              <span>CB</span><span>VISA</span><span>MASTERCARD</span
+              ><span>AMEX</span><span>PAYPAL</span><span>APPLE PAY</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <section class="brand-signoff">
+        <div class="logo-big">A’malie</div>
+        <div class="logo-sub">STUDIO</div>
+      </section>
+    </main>
+  </body>
+</html>
